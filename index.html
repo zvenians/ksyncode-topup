@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101116"><title>ksyncode — Top Up Game & Kalkulator Paket</title><meta name="description" content="Simulasi top up 12 game. Bandingkan biaya pembayaran dan temukan kombinasi paket sesuai target atau anggaran."><link rel="stylesheet" href="style.css"><script src="app.js" defer></script><script defer src="checkout.js"></script></head>
+<body>
+<header><nav class="wrap">
+<a class="brand" href="./"><svg viewBox="0 0 40 36" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 2H16L10 34H0ZM28 2H40L23 18L35 34H22L11 18Z"/></svg>ksyncode</a>
+<button class="active" onclick="catalog()"><i data-i="pad"></i>Top Up</button>
+<button onclick="historyBox()"><i data-i="bill"></i>Cek Transaksi</button>
+<button onclick="calculator()"><i data-i="calc"></i>Kalkulator</button>
+<button class="search" onclick="searchBox()"><i data-i="search"></i><span>Cari game...</span><kbd>/</kbd></button>
+<button class="circle" aria-label="Bantuan" onclick="help()"><i data-i="help"></i></button>
+<button class="account" onclick="profile()"><i data-i="user"></i><span>Akun</span></button>
+</nav></header>
+<main>
+<section class="hero">
+<h1><img src="hero.webp" width="2172" height="724" fetchpriority="high" alt="Flash Sale"></h1>
+<div class="promo wrap"><div class="time"><small>Reset promo dalam</small><b id="clock"></b></div>
+<div class="offer"><strong>Diskon 20% untuk semua game</strong><button class="yellow" onclick="deal()"><i data-i="bolt"></i>Ambil Promo<i data-i="arrow"></i></button></div>
+<button class="coupon" onclick="deal()"><i data-i="ticket"></i> FLASH20</button></div>
+</section>
+<section class="wrap shelf" id="store">
+<div class="line"><h2><i data-i="fire"></i>Game Populer</h2><div id="tabs"></div><button class="sort" onclick="sortBox()"><i data-i="filter"></i><span>Urutkan</span></button></div>
+<div id="games"></div>
+</section>
+<section class="wrap tools"><h2>Butuh berapa diamond lagi?</h2><p>Masukkan harga skin dan saldo game kamu. Kami hitung paket termurah untuk menutup selisihnya.</p><button class="yellow" onclick="calculator()">Hitung paket <i data-i="arrow"></i></button></section>
+</main>
+<footer class="wrap"><b>ksyncode</b><span>Demo portofolio · Semua harga dan transaksi disimulasikan.</span><button onclick="help()">Pusat bantuan</button><button onclick="profile()">Data saya</button></footer>
+<dialog aria-labelledby="title"><div id="box"></div></dialog><div role="status" id="toast"></div>
+</body></html>
